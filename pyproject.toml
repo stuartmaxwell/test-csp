@@ -6,5 +6,8 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "django>=6.0",
-    "django-debug-toolbar>=6.1.0",
+    "django-debug-toolbar",
 ]
+
+[tool.uv.sources]
+django-debug-toolbar = { git = "https://github.com/django-commons/django-debug-toolbar.git", rev = "main" }
